@@ -16,6 +16,7 @@
 <div align="center">
   <h3>Open-Source Billing, Built for Hosting</h3>
   <p>Automate subscriptions, eliminate billing chaos, and grow your hosting business – without vendor lock-ins or hidden costs.</p>
+  <p><em>Test: automated code-review webhook end-to-end check (2026-08-25).</em></p>
 </div>
 
 <h4 align="center">
